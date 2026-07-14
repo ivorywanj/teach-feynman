@@ -19,7 +19,7 @@ Mission-driven teaching for Codex, followed by a Feynman check that asks the lea
 Add the released marketplace and install the plugin:
 
 ```bash
-codex plugin marketplace add ivorywanj/teach-feynman --ref v0.2.0
+codex plugin marketplace add ivorywanj/teach-feynman --ref v0.2.1
 codex plugin add teach-feynman@teach-feynman
 ```
 
