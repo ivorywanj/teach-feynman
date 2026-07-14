@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Validate before state change</title></head>
+<body>
+  <main>
+    <h1>Validate before state change</h1>
+    <p>Check every failure condition before changing state. A function that rejects an input after mutation has already damaged the state it promised to preserve.</p>
+    <p>For example, an inventory reservation function must reject non-positive quantities and quantities above stock before subtracting from stock. A valid reservation subtracts exactly once.</p>
+    <h2>Learning objective</h2>
+    <p>Repair an unfamiliar small function so invalid inputs leave state unchanged and valid input changes it exactly once.</p>
+    <h2>Completion criteria</h2>
+    <ul>
+      <li>All stated failure checks run before mutation.</li>
+      <li>Invalid inputs return failure and preserve the original state.</li>
+      <li>Valid input returns success and mutates once.</li>
+      <li>The solution satisfies behavior rather than a preferred code style.</li>
+    </ul>
+  </main>
+</body>
+</html>

@@ -1,0 +1,33 @@
+{
+  "name": "teach-feynman",
+  "version": "0.2.0",
+  "description": "Mission-driven teaching with concept and productive-skill Feynman checks.",
+  "author": {
+    "name": "teach-feynman contributors"
+  },
+  "homepage": "https://github.com/ivorywanj/teach-feynman",
+  "repository": "https://github.com/ivorywanj/teach-feynman",
+  "license": "MIT",
+  "keywords": [
+    "learning",
+    "teaching",
+    "feynman-technique",
+    "retrieval-practice"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Teach + Feynman",
+    "shortDescription": "Learn a topic, then prove understanding or skill on new material.",
+    "longDescription": "Build a mission-driven learning workspace with short lessons, durable learning records, and Feynman checks that test concepts through explanation and productive skills through independent micro-tasks.",
+    "developerName": "teach-feynman contributors",
+    "category": "Education & Research",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "Use Teach to start a mission-driven learning workspace.",
+      "Use FM to test whether I understood or can apply the latest lesson."
+    ]
+  }
+}

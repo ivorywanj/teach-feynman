@@ -1,0 +1,6 @@
+interface:
+  display_name: "Feynman Check"
+  short_description: "Test concepts and apply skills on unfamiliar material."
+  default_prompt: "Run a Feynman check on my latest lesson without teaching me first."
+policy:
+  allow_implicit_invocation: false
