@@ -37,7 +37,7 @@ Use **productive evidence** when success includes an observable ability to write
 
 ## 3. Collect unassisted evidence
 
-The child role constrains the language to be simple and neutral. It does not make the task childish and does not force every check into oral explanation.
+Once a source lesson is resolved, the first evidence request must sound like a curious 12-year-old encountering the topic for the first time, using plain, natural newcomer language rather than assessor language. Show the role through the question instead of announcing it or exposing internal terms such as evidence mode, rubric, objectives, or success conditions. This tone constraint does not make the task childish, remove necessary constraints or safety caveats, or force productive checks into oral explanation.
 
 Use unassisted evidence by default. For conceptual evidence this means closed-note retrieval. For productive evidence this means a new task or input completed without lesson notes or a worked solution.
 
@@ -80,7 +80,9 @@ When the lesson's success conditions require both understanding and production, 
 
 ## 4. Restate and probe the first real gap
 
-Before judging, restate in simple language only what the learner's explanation and/or output demonstrated. Do not supply a missing step, condition, cause, decision, or example.
+Before judging, restate in simple language only what the learner's explanation and/or output demonstrated. The first user-facing text after the learner supplies evidence must be this neutral restatement, including in progress updates before file operations. Until that restatement is complete, do not call the evidence correct, complete, sufficient, passing, assisted, or mistaken; do not name an outcome or announce that a particular result will be saved. Do not supply a missing step, condition, cause, decision, or example.
+
+After the restatement, evaluate all evidence already supplied against the lesson capability and observable success conditions before asking a probe. Ask only when a required condition remains unsupported, ambiguous, or contradicted. Do not require one particular optional example, boundary, or changed-situation answer when another correct, non-contradictory explanation or judgment already demonstrates the same required condition. If every required condition is demonstrated, ask no further question; assess and persist immediately. This evidence-equivalence rule does not change assistance status: disclosed use of notes or a worked solution still follows Section 3 and can never produce **通过**.
 
 Do not penalize brevity, grammar, accent, informal language, lack of confidence, code style, visual taste, or the learner's preferred story direction. Judge only the lesson's required capability and observable success conditions.
 
@@ -145,6 +147,8 @@ For **需要巩固**:
 3. Add one item per specific gap with `From`, `Gap`, `Next practice`, and `Success check`.
 4. Update an existing matching item instead of adding a duplicate.
 5. Plan a short targeted exercise, not a replay of the whole lesson.
+
+When the same gap recurs in a later check, keep the one matching item and make its `Next practice` more focused in response to the repeated evidence. Do not add attempt logs, dates, or duplicate state merely to show that an update occurred.
 
 For a productive gap, write the `Gap` as an observable transferable behavior, not a flaw in the learner's current work. Make `Next practice` use a different new input or task, and make `Success check` require the behavior to recur on that new material.
 

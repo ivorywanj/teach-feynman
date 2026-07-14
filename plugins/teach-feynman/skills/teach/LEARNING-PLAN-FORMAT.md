@@ -20,6 +20,7 @@
 
 - Keep one item per specific gap.
 - Update an existing matching item instead of adding a duplicate.
+- If the same gap recurs in a later check, keep one item and make `Next practice` more focused based on the repeated evidence; do not append attempt logs or dates.
 - Record only the missing part when the learner understands the rest.
 - For `补充后通过`, schedule one lightweight delayed unassisted recheck that matches the evidence mode: closed-note retrieval for conceptual evidence, or a new input or task for productive evidence.
 - Address unresolved items before unrelated new material.

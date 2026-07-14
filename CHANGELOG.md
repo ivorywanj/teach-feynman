@@ -2,6 +2,14 @@
 
 All notable changes to this project are documented here.
 
+## Unreleased
+
+### Fixed
+
+- The first Feynman evidence request now visibly uses the curious 12-year-old newcomer voice required by the product contract.
+- Conceptual checks now credit a correct equivalent example or changed-situation judgment instead of forcing an unnecessary follow-up for one particular prompt variant.
+- User-facing checks now restate demonstrated evidence before the verdict, and repeated matching gaps adapt the existing next practice without creating duplicate history.
+
 ## 0.2.0 - 2026-07-13
 
 ### Added
